@@ -4,6 +4,7 @@
   "outputDirectory": "dashboard/dist",
   "framework": "vite",
   "rewrites": [
-    { "source": "/((?!assets/).*)", "destination": "/index.html" }
+    { "source": "/privacy", "destination": "/privacy.html" },
+    { "source": "/((?!assets/|privacy\\.html).*)", "destination": "/index.html" }
   ]
 }
